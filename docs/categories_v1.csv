@@ -1,0 +1,13 @@
+class,category,recyclable,recommendation
+battery,E-Waste,Recyclable,Send to an authorized e-waste or battery collection point. Never throw in normal bins.
+biological,Organic Waste,Recyclable,Use composting or organic waste collection.
+brown-glass,Glass,Recyclable,Separate carefully and send to a glass recycling facility.
+green-glass,Glass,Recyclable,Separate carefully and send to a glass recycling facility.
+white-glass,Glass,Recyclable,Separate carefully and send to a glass recycling facility.
+cardboard,Cardboard,Recyclable,Flatten and keep dry. Place in the paper recycling category.
+paper,Paper,Recyclable,Place in the dry waste or paper recycling category.
+plastic,Plastic,Recyclable,Send to a plastic recycling collection centre.
+metal,Metal,Recyclable,Send to a scrap collection or metal recycling centre.
+clothes,General Waste,Reusable,Donate or give to textile reuse centres.
+shoes,General Waste,Reusable,Donate or give to reuse centres.
+trash,General Waste,Non-recyclable,Dispose in the general waste bin.

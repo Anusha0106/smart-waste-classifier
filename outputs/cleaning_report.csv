@@ -1,0 +1,13 @@
+class,count_before,count_after,removed
+battery,942,942,0
+biological,985,985,0
+brown-glass,607,607,0
+cardboard,891,891,0
+clothes,5325,5324,1
+green-glass,629,614,15
+metal,769,769,0
+paper,1050,1050,0
+plastic,865,865,0
+shoes,1977,1977,0
+trash,697,697,0
+white-glass,775,772,3

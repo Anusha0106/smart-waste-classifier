@@ -1,0 +1,5 @@
+model,val_accuracy,test_accuracy
+Logistic Regression,0.4753,0.4794
+Decision Tree,0.4723,0.4614
+Random Forest,0.6361,0.6455
+MobileNetV2 CNN,0.9312,0.933

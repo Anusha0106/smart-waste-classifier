@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+*.lnk
+data/
+/waste_model.keras
+/class_names.json
+docs/app_old.py
+models/random_forest.pkl
+models/*_v1.*
